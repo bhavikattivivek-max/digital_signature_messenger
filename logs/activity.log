@@ -1,0 +1,260 @@
+2025-12-17T17:17:36.202575 Server listening on 0.0.0.0:5000
+2025-12-17T17:17:52.952623 Client connected to 127.0.0.1:5000
+2025-12-17T17:17:52.954067 Client connected: ('127.0.0.1', 49610)
+2025-12-17T17:18:06.862324 Client connected to 127.0.0.1:5000
+2025-12-17T17:18:06.862620 Client connected: ('127.0.0.1', 49613)
+2025-12-17T17:18:10.176331 Server received from bob: hi
+2025-12-17T17:18:10.177073 Sent by bob: hi
+2025-12-17T17:18:10.178074 on_receive: bob -> hi
+2025-12-17T17:18:10.718115 Received from bob: hi - Status: ✅ VALID
+2025-12-17T17:18:51.454500 Generated RSA keys for bob
+2025-12-17T17:18:58.596027 Keys regenerated for bob
+2025-12-17T17:19:03.710887 Server received from bob: come to cafe
+2025-12-17T17:19:03.711380 Sent by bob: come to cafe
+2025-12-17T17:19:03.742750 on_receive: bob -> come to cafe
+2025-12-17T17:19:03.746134 Signature verification failed: Invalid signature
+2025-12-17T17:19:15.503896 Received from bob: come to cafe - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:19:26.814429 Server received from bob: how are you
+2025-12-17T17:19:26.815531 on_receive: bob -> how are you
+2025-12-17T17:19:26.818667 Signature verification failed: Invalid signature
+2025-12-17T17:19:31.873989 Received from bob: how are you - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:19:37.124608 Server received from alice: how are you
+2025-12-17T17:19:37.125373 Sent by alice: how are you
+2025-12-17T17:19:37.125853 on_receive: alice -> how are you
+2025-12-17T17:19:37.182010 Received from alice: how are you - Status: ✅ VALID
+2025-12-17T17:19:45.012375 Server received from bob: come to cafe
+2025-12-17T17:19:45.012882 on_receive: bob -> come to cafe
+2025-12-17T17:19:45.013482 Sent by bob: come to cafe
+2025-12-17T17:19:45.014644 Signature verification failed: Invalid signature
+2025-12-17T17:19:49.160588 Received from bob: come to cafe - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:20:00.274846 Server received from bob: hello
+2025-12-17T17:20:00.275545 Sent by bob: hello
+2025-12-17T17:20:00.276045 on_receive: bob -> hello
+2025-12-17T17:20:00.277588 Signature verification failed: Invalid signature
+2025-12-17T17:20:04.123811 Received from bob: hello - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:20:06.933808 Server received from bob: hi
+2025-12-17T17:20:06.934676 on_receive: bob -> hi
+2025-12-17T17:20:06.937087 Signature verification failed: Invalid signature
+2025-12-17T17:20:15.844892 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:20:30.717968 Server received from alice: come to cafe
+2025-12-17T17:20:30.718535 Sent by alice: come to cafe
+2025-12-17T17:20:30.719120 on_receive: alice -> come to cafe
+2025-12-17T17:20:30.749061 Received from alice: come to cafe - Status: ✅ VALID
+2025-12-17T17:20:51.538280 Server received from bob: hi
+2025-12-17T17:20:51.539197 on_receive: bob -> hi
+2025-12-17T17:20:51.540643 Signature verification failed: Invalid signature
+2025-12-17T17:20:54.395125 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:20:56.890324 Generated RSA keys for bob
+2025-12-17T17:20:58.972722 Keys regenerated for bob
+2025-12-17T17:21:02.773542 Sent by bob: hi
+2025-12-17T17:21:02.773594 Server received from bob: hi
+2025-12-17T17:21:02.774544 on_receive: bob -> hi
+2025-12-17T17:21:02.776718 Signature verification failed: Invalid signature
+2025-12-17T17:21:05.603686 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:21:11.597139 Server received from alice: hi
+2025-12-17T17:21:11.597287 Sent by alice: hi
+2025-12-17T17:21:11.598087 on_receive: alice -> hi
+2025-12-17T17:21:11.622111 Received from alice: hi - Status: ✅ VALID
+2025-12-17T17:21:41.938186 Generated RSA keys for alice
+2025-12-17T17:21:45.097776 Keys regenerated for alice
+2025-12-17T17:21:48.824216 Server received from alice: hi
+2025-12-17T17:21:48.824680 Sent by alice: hi
+2025-12-17T17:21:48.824842 on_receive: alice -> hi
+2025-12-17T17:21:48.827497 Signature verification failed: Invalid signature
+2025-12-17T17:21:52.154859 Received from alice: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:21:55.574702 Sent by bob: hi
+2025-12-17T17:21:55.574742 Server received from bob: hi
+2025-12-17T17:21:55.575724 on_receive: bob -> hi
+2025-12-17T17:21:55.577559 Signature verification failed: Invalid signature
+2025-12-17T17:21:58.897854 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:22:16.372554 Server received from alice: hi
+2025-12-17T17:22:16.373298 Sent by alice: hi
+2025-12-17T17:22:16.373814 on_receive: alice -> hi
+2025-12-17T17:22:16.375302 Signature verification failed: Invalid signature
+2025-12-17T17:22:20.393066 Received from alice: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:22:23.814479 Sent by alice: hello
+2025-12-17T17:22:23.814621 Server received from alice: hello
+2025-12-17T17:22:23.814983 on_receive: alice -> hello
+2025-12-17T17:22:23.816157 Signature verification failed: Invalid signature
+2025-12-17T17:22:25.734481 Received from alice: hello - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:22:28.578117 Server received from alice: go
+2025-12-17T17:22:28.579829 Sent by alice: go
+2025-12-17T17:22:28.579893 on_receive: alice -> go
+2025-12-17T17:22:28.582697 Signature verification failed: Invalid signature
+2025-12-17T17:22:30.517837 Received from alice: go - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:22:32.010903 Client error ('127.0.0.1', 49610): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T17:22:32.011550 Client disconnected: ('127.0.0.1', 49610)
+2025-12-17T17:22:34.157896 Client error ('127.0.0.1', 49613): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T17:22:34.158330 Client disconnected: ('127.0.0.1', 49613)
+2025-12-17T17:25:29.372882 Server listening on 0.0.0.0:5000
+2025-12-17T17:26:42.923011 Client connected to 127.0.0.1:5000
+2025-12-17T17:26:42.923158 Client connected: ('127.0.0.1', 53532)
+2025-12-17T17:27:22.360112 Client connected to 127.0.0.1:5000
+2025-12-17T17:27:22.360454 Client connected: ('127.0.0.1', 53538)
+2025-12-17T17:27:35.528354 Sent by bob: hi
+2025-12-17T17:27:35.528965 Server received from bob: hi
+2025-12-17T17:27:35.529428 on_receive: bob -> hi
+2025-12-17T17:27:35.804830 Received from bob: hi - Status: ✅ VALID
+2025-12-17T17:27:44.403694 Server received from alice: come to cafe
+2025-12-17T17:27:44.403740 Sent by alice: come to cafe
+2025-12-17T17:27:44.404790 on_receive: alice -> come to cafe
+2025-12-17T17:27:44.447805 Received from alice: come to cafe - Status: ✅ VALID
+2025-12-17T17:31:38.426242 Sent by alice: hello
+lice: hello
+2025-12-17T17:31:38.427210 on_receive: alice -> hello
+2025-12-17T17:31:38.438097 Received from alice: hello - Status: ✅ VALID
+2025-12-17T17:31:44.547322 Server received from bob: uefhui
+2025-12-17T17:31:44.547693 Sent by bob: uefhui
+2025-12-17T17:31:44.547962 on_receive: bob -> uefhui
+2025-12-17T17:31:44.567190 Received from bob: uefhui - Status: ✅ VALID
+2025-12-17T17:31:46.688475 Server received from bob: juhvbieuhsudjneoiuuhu
+2025-12-17T17:31:46.688487 Sent by bob: juhvbieuhsudjneoiuuhu
+2025-12-17T17:31:46.689382 on_receive: bob -> juhvbieuhsudjneoiuuhu
+2025-12-17T17:31:46.703238 Received from bob: juhvbieuhsudjneoiuuhu - Status: ✅ VALID
+2025-12-17T17:31:47.844434 Server received from bob: iurgfghbdk
+2025-12-17T17:31:47.845125 Sent by bob: iurgfghbdk
+2025-12-17T17:31:47.845786 on_receive: bob -> iurgfghbdk
+2025-12-17T17:31:47.881008 Received from bob: iurgfghbdk - Status: ✅ VALID
+2025-12-17T17:31:49.320544 Server received from bob: efiugcbkjjbj
+2025-12-17T17:31:49.321208 Sent by bob: efiugcbkjjbj
+2025-12-17T17:31:49.321812 on_receive: bob -> efiugcbkjjbj
+2025-12-17T17:31:49.330566 Received from bob: efiugcbkjjbj - Status: ✅ VALID
+2025-12-17T17:31:50.342997 Server received from bob: 4dklnsieueg
+2025-12-17T17:31:50.343517 Sent by bob: 4dklnsieueg
+2025-12-17T17:31:50.343652 on_receive: bob -> 4dklnsieueg
+2025-12-17T17:31:50.358073 Received from bob: 4dklnsieueg - Status: ✅ VALID
+2025-12-17T17:31:56.293874 Server received from alice: usdnjudhh
+2025-12-17T17:31:56.294408 Sent by alice: usdnjudhh
+2025-12-17T17:31:56.294633 on_receive: alice -> usdnjudhh
+2025-12-17T17:31:56.320494 Received from alice: usdnjudhh - Status: ✅ VALID
+2025-12-17T17:32:55.842698 Sent by bob: bomb is to blasted in xxxx
+2025-12-17T17:32:55.842775 Server received from bob: bomb is to blasted in xxxx
+2025-12-17T17:32:55.843495 on_receive: bob -> bomb is to blasted in xxxx
+2025-12-17T17:32:55.859127 Received from bob: bomb is to blasted in xxxx - Status: ✅ VALID
+2025-12-17T17:33:11.247461 Client error ('127.0.0.1', 53532): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T17:33:11.248256 Client disconnected: ('127.0.0.1', 53532)
+2025-12-17T17:33:13.004357 Client error ('127.0.0.1', 53538): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T17:33:13.004709 Client disconnected: ('127.0.0.1', 53538)
+2025-12-17T17:33:19.349017 Client connected to 127.0.0.1:5000
+2025-12-17T17:33:19.349199 Client connected: ('127.0.0.1', 55848)
+2025-12-17T17:33:25.846002 Client connected to 127.0.0.1:5000
+2025-12-17T17:33:25.846251 Client connected: ('127.0.0.1', 55850)
+2025-12-17T17:33:30.597785 Server received from alice: hi
+2025-12-17T17:33:30.598331 Sent by alice: hi
+2025-12-17T17:33:30.598894 on_receive: alice -> hi
+2025-12-17T17:33:30.627929 Received from alice: hi - Status: ✅ VALID
+2025-12-17T17:33:37.075549 Generated RSA keys for bob
+2025-12-17T17:33:39.387399 Keys regenerated for bob
+2025-12-17T17:33:46.731048 Sent by bob: hi
+2025-12-17T17:33:46.731641 Server received from bob: hi
+2025-12-17T17:33:46.732078 on_receive: bob -> hi
+2025-12-17T17:33:46.789180 Received from bob: hi - Status: ✅ VALID
+2025-12-17T17:33:54.277591 Server received from bob: hi
+2025-12-17T17:33:54.277635 Sent by bob: hi
+2025-12-17T17:33:54.279003 on_receive: bob -> hi
+2025-12-17T17:33:54.287987 Received from bob: hi - Status: ✅ VALID
+2025-12-17T17:33:59.690727 Generated RSA keys for alice
+2025-12-17T17:34:02.582959 Keys regenerated for alice
+2025-12-17T17:34:09.905471 Sent by alice: how are you
+2025-12-17T17:34:09.905493 Server received from alice: how are you
+2025-12-17T17:34:09.906369 on_receive: alice -> how are you
+2025-12-17T17:34:09.909398 Signature verification failed: Invalid signature
+2025-12-17T17:34:15.038136 Received from alice: how are you - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:34:22.132680 Generated RSA keys for alice
+2025-12-17T17:34:25.128912 Keys regenerated for alice
+2025-12-17T17:34:29.398257 Server received from bob: hi
+2025-12-17T17:34:29.398483 Sent by bob: hi
+2025-12-17T17:34:29.398984 on_receive: bob -> hi
+2025-12-17T17:34:29.416635 Received from bob: hi - Status: ✅ VALID
+2025-12-17T17:34:34.992761 Server received from alice: hello
+2025-12-17T17:34:35.020939 Sent by alice: hello
+2025-12-17T17:34:35.021862 on_receive: alice -> hello
+2025-12-17T17:34:35.024394 Signature verification failed: Invalid signature
+2025-12-17T17:34:38.172331 Received from alice: hello - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:34:41.035795 Generated RSA keys for bob
+2025-12-17T17:34:42.860093 Keys regenerated for bob
+2025-12-17T17:34:46.040215 Server received from bob: hi
+2025-12-17T17:34:46.040735 on_receive: bob -> hi
+2025-12-17T17:34:46.042829 Signature verification failed: Invalid signature
+2025-12-17T17:34:48.861637 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:34:53.183665 Server received from alice: hi
+2025-12-17T17:34:53.183754 Sent by alice: hi
+2025-12-17T17:34:53.184748 on_receive: alice -> hi
+2025-12-17T17:34:53.187296 Signature verification failed: Invalid signature
+2025-12-17T17:34:57.721460 Received from alice: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:35:07.451133 Sent by bob: hi
+rom bob: hi
+2025-12-17T17:35:07.452028 on_receive: bob -> hi
+2025-12-17T17:35:07.453618 Signature verification failed: Invalid signature
+2025-12-17T17:35:10.469793 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:35:19.949924 Server received from alice: hello
+2025-12-17T17:35:19.950979 on_receive: alice -> hello
+2025-12-17T17:35:19.952633 Signature verification failed: Invalid signature
+2025-12-17T17:35:22.714936 Received from alice: hello - Status: ❌ TAMPERED/MODIFIED
+2025-12-17T17:38:48.041330 Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T23:38:33.457161 Connection error: [WinError 10065] A socket operation was attempted to an unreachable host
+2025-12-17T23:38:50.568432 Server listening on 0.0.0.0:5000
+2025-12-17T23:39:02.815611 Connection error: [WinError 10065] A socket operation was attempted to an unreachable host
+2025-12-17T23:39:40.442684 Connection error: [WinError 10065] A socket operation was attempted to an unreachable host
+2025-12-17T23:40:16.912461 Generated RSA keys for gui
+2025-12-17T23:40:17.046267 Connection error: [WinError 10065] A socket operation was attempted to an unreachable host
+2025-12-17T23:41:41.785766 Client connected to 127.0.0.1:5000
+2025-12-17T23:41:41.789172 Client connected: ('127.0.0.1', 55020)
+2025-12-17T23:43:08.978525 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-17T23:43:38.599136 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-17T23:44:00.133996 Server listening on 0.0.0.0:5000
+2025-12-17T23:44:10.982955 Client connected: ('127.0.0.1', 54384)
+2025-12-17T23:44:10.983247 Client connected to 127.0.0.1:5000
+2025-12-17T23:44:28.498610 Client connected to 127.0.0.1:5000
+2025-12-17T23:44:28.498853 Client connected: ('127.0.0.1', 62683)
+2025-12-17T23:44:34.814409 Client error ('127.0.0.1', 55020): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T23:44:34.814965 Client disconnected: ('127.0.0.1', 55020)
+2025-12-17T23:45:08.838329 Sent by alice: hi
+2025-12-17T23:45:08.838389 Server received from alice: hi
+2025-12-17T23:45:08.839231 on_receive: alice -> hi
+2025-12-17T23:45:09.348505 Received from alice: hi - Status: ✅ VALID
+2025-12-17T23:45:19.240391 Sent by bob: hello
+2025-12-17T23:45:19.240480 Server received from bob: hello
+2025-12-17T23:45:19.241294 on_receive: bob -> hello
+2025-12-17T23:45:19.293485 Received from bob: hello - Status: ✅ VALID
+2025-12-17T23:57:03.211280 Server listening on 0.0.0.0:5000
+2025-12-17T23:57:50.140151 Client connected to 127.0.0.1:5000
+2025-12-17T23:58:38.136630 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-17T23:59:08.724516 Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-17T23:59:47.421396 Generated RSA keys for ab
+2025-12-18T00:00:35.092443 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-18T00:01:30.788512 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-18T00:02:06.653235 Connection error: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2025-12-18T00:02:30.288308 Client connected to 127.0.0.1:5000
+2025-12-18T00:02:30.288467 Client connected: ('127.0.0.1', 57335)
+2025-12-18T00:02:43.918911 Generated RSA keys for al
+2025-12-18T00:02:44.045429 Client connected to 127.0.0.1:5000
+2025-12-18T00:02:44.045810 Client connected: ('127.0.0.1', 57338)
+2025-12-18T00:03:31.878766 Client error ('127.0.0.1', 57335): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-18T00:03:31.879237 Client disconnected: ('127.0.0.1', 57335)
+2025-12-18T00:03:35.750753 Client error ('127.0.0.1', 57338): [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-18T00:03:35.751121 Client disconnected: ('127.0.0.1', 57338)
+2026-01-22T10:01:08.981994 Server listening on 0.0.0.0:5000
+2026-01-22T10:01:27.266453 Client connected to 127.0.0.1:5000
+2026-01-22T10:24:20.195779 Server listening on 0.0.0.0:5000
+2026-01-22T10:24:51.302623 Client connected to 127.0.0.1:5000
+2026-01-22T10:25:06.457862 Client connected to 127.0.0.1:5000
+2026-01-22T10:25:15.695336 Sent by alice: hi
+2026-01-22T10:25:16.138909 Received from alice: hi - Status: ✅ VALID
+2026-01-22T10:25:19.080575 Sent by bob: hi
+2026-01-22T10:25:19.136301 Received from bob: hi - Status: ✅ VALID
+2026-01-22T17:16:08.290390 Server listening on 0.0.0.0:5000
+2026-01-22T17:16:20.652887 Client connected to 127.0.0.1:5000
+2026-01-22T17:16:20.653393 Client connected: ('127.0.0.1', 64829)
+2026-01-22T17:16:31.950729 Client connected to 127.0.0.1:5000
+2026-01-22T17:16:31.951085 Client connected: ('127.0.0.1', 64832)
+2026-01-22T17:16:59.673192 Server received from bob: hi
+2026-01-22T17:16:59.673372 Sent by bob: hi
+2026-01-22T17:16:59.673882 on_receive: bob -> hi
+2026-01-22T17:17:00.336430 Received from bob: hi - Status: ✅ VALID
+2026-01-22T17:17:26.817583 Generated RSA keys for bob
+2026-01-22T17:17:28.523017 Keys regenerated for bob
+2026-01-22T17:17:36.566874 Server received from bob: hi
+2026-01-22T17:17:36.567594 on_receive: bob -> hi
+2026-01-22T17:17:36.569696 Signature verification failed: Invalid signature
+2026-01-22T17:17:40.886728 Received from bob: hi - Status: ❌ TAMPERED/MODIFIED

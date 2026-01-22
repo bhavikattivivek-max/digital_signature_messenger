@@ -1,0 +1,10 @@
+{
+  "alice": {
+    "mismatches": 10,
+    "total_messages": 18
+  },
+  "bob": {
+    "mismatches": 1,
+    "total_messages": 11
+  }
+}
